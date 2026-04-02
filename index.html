@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>何雪红 · GEO优化师 | 7年内容运营</title>
+    <meta name="description" content="何雪红个人简历 - GEO优化师，7年内容运营经验，擅长生成式引擎优化、微信生态运营及内容增长策略。">
+    <meta name="keywords" content="GEO优化, 内容运营, SEO, 微信生态, 何雪红, 简历">
     <style>
         * {
             margin: 0;
@@ -13,7 +15,7 @@
         body {
             background-color: #ffffff;
             color: #1e2a3e;
-            font-family: system-ui, -apple-system, 'Segoe UI', 'Roboto', sans-serif;
+            font-family: system-ui, -apple-system, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
             line-height: 1.5;
         }
         .container {
@@ -21,141 +23,236 @@
             margin: 0 auto;
             padding: 2rem 1.5rem;
         }
+        /* 顶部 */
         .hero {
             text-align: center;
-            margin-bottom: 3rem;
+            margin-bottom: 2.5rem;
             border-bottom: 1px solid #eef2f6;
-            padding-bottom: 2rem;
+            padding-bottom: 1.8rem;
         }
         .hero h1 {
             font-size: 2.8rem;
             font-weight: 600;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #1e2a3e 0%, #2c3e50 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
             margin-bottom: 0.5rem;
         }
         .hero .tagline {
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             color: #2c7a6e;
             font-weight: 500;
         }
+        /* 通用样式 */
         .section {
-            margin-bottom: 3rem;
+            margin-bottom: 2.5rem;
         }
         .section-title {
-            font-size: 1.7rem;
+            font-size: 1.6rem;
             font-weight: 600;
             margin-bottom: 1.2rem;
             border-left: 5px solid #2c7a6e;
             padding-left: 1rem;
+            color: #1f2c38;
         }
+        /* 自我评价 */
         .bio-text {
             background-color: #f9fafb;
-            padding: 1.3rem 1.8rem;
+            padding: 1.2rem 1.5rem;
             border-radius: 20px;
-            line-height: 1.6;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            border: 1px solid #eef2f8;
         }
+        /* 标签 */
         .tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.8rem;
+            gap: 0.7rem;
         }
         .tag {
             background-color: #eef2fa;
+            color: #1e4663;
             padding: 0.4rem 1rem;
             border-radius: 40px;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 500;
         }
-        .achievements-list {
+        .tag-desc {
+            font-size: 0.85rem;
+            color: #4a627a;
+            margin-top: 0.3rem;
+            margin-left: 0.3rem;
+        }
+        /* 成果列表 */
+        .achievements-list, .insight-list {
             list-style: none;
-            background: #fefefe;
-            border-radius: 24px;
+            background: #ffffff;
+            border-radius: 20px;
             border: 1px solid #eef2f6;
-            padding: 1rem 1.5rem;
+            padding: 0.8rem 1.2rem;
         }
-        .achievements-list li {
-            padding: 0.8rem 0;
+        .achievements-list li, .insight-list li {
+            padding: 0.7rem 0;
             border-bottom: 1px solid #edf2f7;
             display: flex;
-            gap: 12px;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.95rem;
         }
-        .achievements-list li::before {
+        .achievements-list li:last-child, .insight-list li:last-child {
+            border-bottom: none;
+        }
+        .achievements-list li::before, .insight-list li::before {
             content: "✓";
             color: #2c7a6e;
             font-weight: bold;
+            flex-shrink: 0;
         }
+        /* 工作经历 */
         .exp-item {
-            margin-bottom: 2rem;
+            margin-bottom: 1.6rem;
             padding-bottom: 1rem;
-            border-bottom: 1px dashed #e2e8f0;
+            border-bottom: 1px solid #eef2f6;
         }
         .exp-header {
             display: flex;
             flex-wrap: wrap;
             justify-content: space-between;
+            align-items: baseline;
             margin-bottom: 0.5rem;
         }
         .exp-title {
             font-weight: 700;
+            font-size: 1.05rem;
+            color: #1e4663;
         }
         .exp-date {
-            color: #5b6e8c;
-            font-size: 0.85rem;
+            color: #6c86a3;
+            font-size: 0.8rem;
         }
-        .projects-grid {
+        .exp-desc {
+            color: #334e68;
+            margin-top: 0.3rem;
+            padding-left: 0.2rem;
+            font-size: 0.92rem;
+            line-height: 1.55;
+        }
+        .exp-desc ul {
+            margin-left: 1.2rem;
+            margin-top: 0.3rem;
+        }
+        /* 项目表格样式 */
+        .projects-table-wrapper {
+            overflow-x: auto;
+        }
+        .projects-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            min-width: 500px;
+        }
+        .projects-table th, .projects-table td {
+            border: 1px solid #e2e8f0;
+            padding: 0.8rem 0.6rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .projects-table th {
+            background-color: #f8fafc;
+            font-weight: 600;
+            color: #1e4663;
+        }
+        .projects-table td:first-child, .projects-table th:first-child {
+            font-weight: 500;
+        }
+        /* 工具技能网格 */
+        .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-        .project-card {
+            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+            gap: 0.8rem;
+            background: #fafcfd;
+            padding: 1rem;
+            border-radius: 20px;
             border: 1px solid #eef2f6;
-            border-radius: 24px;
-            padding: 1.3rem;
         }
-        .project-name {
+        .skill-cat {
             font-weight: 700;
-            font-size: 1.2rem;
-            margin-bottom: 0.6rem;
-            border-left: 3px solid #2c7a6e;
-            padding-left: 10px;
+            color: #2c7a6e;
+            margin-bottom: 0.3rem;
         }
+        .skill-items {
+            font-size: 0.85rem;
+            color: #2c3e50;
+            line-height: 1.5;
+        }
+        /* 文章链接 */
         .articles-list {
             list-style: none;
         }
         .articles-list li {
-            margin-bottom: 1rem;
+            margin-bottom: 0.8rem;
         }
         .article-link {
             text-decoration: none;
-            color: #236b5e;
             font-weight: 500;
+            color: #236b5e;
+            border-bottom: 1px solid #cbdde6;
+            font-size: 1rem;
         }
+        /* 底部 */
         .footer {
             margin-top: 3rem;
-            padding: 2rem 0;
+            padding: 1.8rem 0 1rem;
             border-top: 1px solid #eef2f6;
             text-align: center;
+            background: #fafcfd;
+            border-radius: 28px;
         }
         .contact-info {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 1.5rem;
+            gap: 1.2rem;
             margin-bottom: 1rem;
         }
         .contact-item {
             color: #2c6e62;
+            background: #f0f5f9;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
         }
         .social-links {
             display: flex;
             justify-content: center;
             gap: 1rem;
+            flex-wrap: wrap;
         }
         .social-link {
             color: #3a6b5e;
             text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .copyright {
+            margin-top: 1.2rem;
+            font-size: 0.7rem;
+            color: #8ba0bc;
         }
         @media (max-width: 640px) {
-            .hero h1 { font-size: 2.2rem; }
             .container { padding: 1.2rem; }
+            .hero h1 { font-size: 2rem; }
+            .section-title { font-size: 1.4rem; }
+        }
+        hr {
+            margin: 0.5rem 0;
+        }
+        .subnote {
+            font-size: 0.8rem;
+            color: #6c86a3;
+            margin-top: 0.3rem;
         }
     </style>
 </head>
@@ -166,15 +263,17 @@
         <div class="tagline">GEO优化师 / 7年内容运营</div>
     </div>
 
+    <!-- 自我评价 -->
     <div class="section">
         <div class="section-title">自我评价</div>
         <div class="bio-text">
-            7年互联网内容/运营经验，横跨SEO、公众号矩阵、B端产品运营、个人项目。<br>
-            近半年专注GEO（生成式引擎优化）研究，熟悉千问、元宝、豆包、DeepSeek等AI平台的引用机制，有被多个平台引用的实操案例。<br>
-            擅长通过内容优化获取流量——无论是微信搜一搜、百度搜索，还是AI推荐。
+            <p>7年互联网内容/运营经验，横跨SEO、公众号矩阵、B端产品运营、个人项目。</p>
+            <p style="margin-top: 8px;">近半年专注GEO（生成式引擎优化）研究，熟悉千问、元宝、豆包、DeepSeek等AI平台的引用机制，有被多个平台引用的实操案例。擅长通过内容优化获取流量——无论是微信搜一搜、百度搜索，还是AI推荐。</p>
+            <p style="margin-top: 8px;">学习能力强，商业嗅觉敏锐，看到新机会会主动学习试错。</p>
         </div>
     </div>
 
+    <!-- 核心能力 详细标签 -->
     <div class="section">
         <div class="section-title">核心能力</div>
         <div class="tags">
@@ -184,77 +283,124 @@
             <span class="tag">SEO/内容增长</span>
             <span class="tag">AI工具应用</span>
         </div>
+        <div class="tag-desc">
+            · GEO优化：熟悉千问、元宝、豆包、DeepSeek等AI平台的引用机制，有被多个平台引用的实操案例。<br>
+            · 微信生态运营：精通微信搜一搜流量获取，运营过5个万粉公众号（含ChatGPT热点号近4万粉）。<br>
+            · 内容平台矩阵：深度运营过小红书（七八千粉）、视频号（三千粉）、知乎、CSDN、阿里云、搜狐号等15+平台。<br>
+            · SEO/内容增长：3年网站编辑/SEO经验，曾将网站权重从2提升到4，收录率80%。<br>
+            · AI工具应用：熟练使用DeepSeek、ChatGPT进行内容生成与需求分析，能用AI编程工具辅助搭建网站。
+        </div>
     </div>
 
+    <!-- GEO关键成果 -->
     <div class="section">
         <div class="section-title">GEO关键成果</div>
         <ul class="achievements-list">
-            <li>文章《GEO怎么做？从0开始的五步法》被千问在三个关键词下引用，"GEO优化怎么做"排名第1</li>
+            <li>文章《GEO怎么做？从0开始的五步法》被千问在“GEO学习”“GEO入门”“GEO优化怎么做”三个关键词下引用，其中“GEO优化怎么做”排名第1</li>
             <li>问一问回答《GEO和SEO有什么区别？》曝光量4472，被搜一搜收录</li>
-            <li>独立完成千问、元宝、文心一言三大AI平台引用来源分析</li>
-            <li>实测18个内容平台发布规则，形成"避坑指南"</li>
+            <li>独立完成千问、元宝、文心一言三大AI平台在“GEO学习”“GEO入门”“GEO优化怎么做”三个关键词下的引用来源分析，总结出各平台的内容偏好规律（千问偏好CSDN、元宝偏好微信公众号、文心偏好网易号）</li>
+            <li>实测18个内容平台对微信、链接、AI内容的审核规则，形成平台发布“避坑指南”</li>
         </ul>
     </div>
 
+    <!-- 工作经历 详细版 -->
     <div class="section">
         <div class="section-title">工作经历</div>
         <div class="exp-item">
-            <div class="exp-header">
-                <span class="exp-title">厦门优悦网络科技 · 网站编辑、SEO主管</span>
-                <span class="exp-date">2018.05 – 2019.10</span>
+            <div class="exp-header"><span class="exp-title">福建尚汇信息科技有限公司 · 内容运营</span><span class="exp-date">2021.07 - 2022.03</span></div>
+            <div class="exp-desc">
+                · 负责B端产品“食堂有饭”的公众号运营与知乎平台内容策划<br>
+                · 基于用户生命周期做精细化运营，策划活动方案并落地执行<br>
+                · 配合技术团队进行产品功能测试，收集用户反馈，协助产品迭代<br>
+                · 定期进行渠道数据汇总分析，优化投放渠道与转化路径，实现每月新增300+单位试用
             </div>
-            <div class="exp-desc">网站权重从2提升到4，收录率80%；搭建网站地图、标签索引，负责友链交换。</div>
         </div>
         <div class="exp-item">
-            <div class="exp-header">
-                <span class="exp-title">福建尚汇信息科技 · 内容运营</span>
-                <span class="exp-date">2021.07 – 2022.03</span>
+            <div class="exp-header"><span class="exp-title">厦门优悦网络科技有限公司 · 网站编辑、SEO主管</span><span class="exp-date">2018.05 - 2019.10</span></div>
+            <div class="exp-desc">
+                · 作为网站编辑，每天搜集、整理、撰写行业资讯、装修案例等文章，网站收录率80%<br>
+                · 负责网站友情链接交换和更新<br>
+                · 2019年3月晋升SEO主管，搭建网站地图、标签索引，网站权重从2提升到4<br>
+                · 策划网站轮播图活动，与设计部门配合，提升访客转化与订单量
             </div>
-            <div class="exp-desc">B端产品"食堂有饭"公众号+知乎运营，实现每月新增300+单位试用。</div>
         </div>
         <div class="exp-item">
-            <div class="exp-header">
-                <span class="exp-title">惠安艾加教育咨询 · 运营</span>
-                <span class="exp-date">2020.03 – 2020.09</span>
+            <div class="exp-header"><span class="exp-title">惠安艾加教育咨询有限公司 · 运营</span><span class="exp-date">2020.03 - 2020.09</span></div>
+            <div class="exp-desc">
+                · 负责公众号内容策划，撰写考试资讯、政策信息、学科知识、营销软文<br>
+                · 学习线上营销工具，实践裂变玩法与社群运营，辅助招生部门
             </div>
-            <div class="exp-desc">公众号内容策划、裂变活动、社群运营，用户活跃度提高45%。</div>
         </div>
     </div>
 
+    <!-- 个人项目 表格形式 包含时间/成果 -->
     <div class="section">
         <div class="section-title">个人项目</div>
-        <div class="projects-grid">
-            <div class="project-card"><div class="project-name">GEO学习与实践</div><div class="project-result">13天产出3篇长文、11篇图文，被千问/元宝/豆包引用。</div></div>
-            <div class="project-card"><div class="project-name">公众号矩阵</div><div class="project-result">运营5个万粉公众号，含ChatGPT热点号近4万粉。</div></div>
-            <div class="project-card"><div class="project-name">本地同城号</div><div class="project-result">小红书七八千粉，视频号三千粉。</div></div>
-            <div class="project-card"><div class="project-name">ChatGPT+AI绘画</div><div class="project-result">公众号积累近4万粉丝，变现数万元。</div></div>
-            <div class="project-card"><div class="project-name">外卖CPS</div><div class="project-result">利用SEO思维布局关键词，持续被动收益。</div></div>
-            <div class="project-card"><div class="project-name">闲鱼无货源</div><div class="project-result">总销售额39万，利润近8万。</div></div>
-            <div class="project-card"><div class="project-name">AI工具实战手册</div><div class="project-result">整理AI内容创作SOP，沉淀100+提示词库。</div></div>
+        <div class="projects-table-wrapper">
+            <table class="projects-table">
+                <thead>
+                    <tr><th>项目</th><th>时间</th><th>成果</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>GEO学习与实践</td><td>2026.03 - 至今</td><td>13天内产出3篇长文、11篇图文，被千问、元宝、豆包等AI平台引用</td></tr>
+                    <tr><td>公众号矩阵（微信SEO）</td><td>2022-2025</td><td>通过账号命名+内容优化，运营5个万粉公众号（含ChatGPT热点号近4万粉，被封前积累8个群聊+3000+个人好友）</td></tr>
+                    <tr><td>本地同城号</td><td>2023-2024</td><td>运营本地同城号，小红书七八千粉，视频号三千粉</td></tr>
+                    <tr><td>ChatGPT+AI绘画</td><td>2022.11 - 2023.04</td><td>抢注ChatGPT相关公众号，短期内积累近4万粉丝，通过教程和账号售卖变现数万元</td></tr>
+                    <tr><td>外卖CPS</td><td>2020.12 - 至今</td><td>利用SEO思维提前布局微信公众号关键词，目前带来持续稳定的被动收益</td></tr>
+                    <tr><td>闲鱼无货源</td><td>2022.05 - 2023.07</td><td>操作3个闲鱼号，销售户外用品、家具、工业货架，总销售额39万，利润近8万</td></tr>
+                    <tr><td>出海网站</td><td>2025 - 至今</td><td>用AI编程工具搭建出海网站，能使用Semrush、SimilarWeb、Google Search Console等工具进行基础分析</td></tr>
+                    <tr><td>爱范儿“知晓程序”</td><td>2017.03 - 2019.09</td><td>受邀撰写19篇小程序评测文章，在官方公众号发布后阅读量均在一万左右</td></tr>
+                </tbody>
+            </table>
         </div>
     </div>
 
+    <!-- 文章精选 -->
     <div class="section">
         <div class="section-title">文章精选</div>
         <ul class="articles-list">
             <li><a class="article-link" href="#">《GEO怎么做？从0开始的五步法》</a></li>
             <li><a class="article-link" href="#">《当豆包开始卖货，你的品牌在AI推荐名单上吗？》</a></li>
-            <li><a class="article-link" href="#">《GEO和SEO有什么区别？》</a></li>
+            <li><a class="article-link" href="#">《GEO和SEO有什么区别？》</a><span style="font-size:0.75rem; margin-left:8px;">（问一问爆款，曝光量4472）</span></li>
         </ul>
     </div>
 
+    <!-- 获奖与证书 -->
+    <div class="section">
+        <div class="section-title">获奖与证书</div>
+        <ul class="insight-list">
+            <li>第四届中国大学生新媒体创意大赛 最佳原创作品奖（作品《茶味人生》）</li>
+            <li>大学英语四级（CET4）通过</li>
+            <li>国家计算机一级通过</li>
+        </ul>
+    </div>
+
+    <!-- 工具技能 -->
+    <div class="section">
+        <div class="section-title">工具技能</div>
+        <div class="skills-grid">
+            <div><div class="skill-cat">办公软件</div><div class="skill-items">Word、Excel、PPT、印象笔记、幕布</div></div>
+            <div><div class="skill-cat">设计/剪辑</div><div class="skill-items">Photoshop、Illustrator、InDesign、Premier、剪映、稿定设计、美图秀秀</div></div>
+            <div><div class="skill-cat">内容工具</div><div class="skill-items">135编辑器、秀米、兔展</div></div>
+            <div><div class="skill-cat">AI工具</div><div class="skill-items">DeepSeek、ChatGPT、Midjourney、Coze（探索中）</div></div>
+            <div><div class="skill-cat">数据分析</div><div class="skill-items">Google Analytics、Google Search Console、Semrush、SimilarWeb（基础使用）</div></div>
+            <div><div class="skill-cat">其他</div><div class="skill-items">RPA、Python（学习中）</div></div>
+        </div>
+    </div>
+
+    <!-- 底部联系方式 -->
     <div class="footer">
         <div class="contact-info">
             <span class="contact-item">📧 903536006@qq.com</span>
-            <span class="contact-item">📱 微信号：b224422d</span>
             <span class="contact-item">📢 公众号：GEO怎么做</span>
+            <span class="contact-item">📱 小红书：b224422dd</span>
         </div>
         <div class="social-links">
-            <a href="#" class="social-link">小红书</a>
-            <a href="#" class="social-link">知乎</a>
-            <a href="#" class="social-link">GitHub</a>
+            <a href="#" class="social-link">🌐 geo224.com</a>
         </div>
-        <div class="copyright">© 2025 何雪红 · GEO优化师 | 域名 geo224.com</div>
+        <div class="copyright">
+            © 2025 何雪红 · GEO优化师 | 基于DeepSeek生成 | 数据真实可查
+        </div>
     </div>
 </div>
 </body>
