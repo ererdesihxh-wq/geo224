@@ -3,405 +3,1338 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>何雪红 · GEO优化师 | 7年内容运营</title>
-    <meta name="description" content="何雪红个人简历 - GEO优化师，7年内容运营经验，擅长生成式引擎优化、微信生态运营及内容增长策略。">
-    <meta name="keywords" content="GEO优化, 内容运营, SEO, 微信生态, 何雪红, 简历">
+    <title>何雪红 · 二二得四 | AI内容运营 · 生财系实战 · 7年经验</title>
+    <meta name="description" content="何雪红（二二得四），生财有术老圈友，7年互联网内容/运营。内容被千问/元宝/豆包等AI平台引用、GEO关键词曾达排名第1、5个万粉公众号、私域转化实战。求职AI内容运营/知识付费/私域增长。">
+    <meta property="og:title" content="何雪红 · 二二得四 | AI内容运营 × 私域转化">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="生财有术老圈友 · 7年内容/运营 · 内容被千问/元宝/豆包引用 · 5个万粉号 · 私域转化实战">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E4%3C/text%3E%3C/svg%3E">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        :root {
+            --bg: #f6f7f9;
+            --card: #ffffff;
+            --ink: #16181d;
+            --muted: #5f6672;
+            --line: #e6e8ee;
+            --accent: #4f46e5;
+            --accent-soft: #eef0ff;
+            --green: #0f9d6b;
+            --green-soft: #e6f7f0;
+            --amber: #b4751b;
+            --amber-soft: #fdf3e0;
+            --red: #d64545;
+            --purple: #7c3aed;
+            --sky: #0a7ea4;
+            --sky-soft: #e8f6fb;
+            --mono: "SF Mono", "Cascadia Code", ui-monospace, Consolas, "Courier New", monospace;
+            --radius: 16px;
+            --shadow: 0 1px 2px rgba(22, 24, 29, 0.05), 0 4px 16px rgba(22, 24, 29, 0.05);
+            --shadow-hover: 0 2px 4px rgba(22, 24, 29, 0.06), 0 10px 28px rgba(22, 24, 29, 0.10);
         }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
         body {
-            background-color: #ffffff;
-            color: #1e2a3e;
-            font-family: system-ui, -apple-system, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
-            line-height: 1.5;
+            background: var(--bg);
+            color: var(--ink);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
         }
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 2rem 1.5rem;
+
+        a { color: inherit; }
+
+        ::selection { background: rgba(79, 70, 229, 0.18); }
+
+        .container { max-width: 1160px; margin: 0 auto; padding: 0 1.4rem; }
+
+        /* ============ 顶栏 ============ */
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(246, 247, 249, 0.88);
+            backdrop-filter: saturate(180%) blur(12px);
+            -webkit-backdrop-filter: saturate(180%) blur(12px);
+            border-bottom: 1px solid var(--line);
         }
-        /* 顶部 */
-        .hero {
-            text-align: center;
-            margin-bottom: 2.5rem;
-            border-bottom: 1px solid #eef2f6;
-            padding-bottom: 1.8rem;
+        .topbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 58px;
         }
-        .hero h1 {
-            font-size: 2.8rem;
-            font-weight: 600;
-            letter-spacing: -0.02em;
-            background: linear-gradient(135deg, #1e2a3e 0%, #2c3e50 100%);
-            background-clip: text;
-            -webkit-background-clip: text;
-            color: transparent;
-            margin-bottom: 0.5rem;
-        }
-        .hero .tagline {
-            font-size: 1.2rem;
-            color: #2c7a6e;
-            font-weight: 500;
-        }
-        /* 通用样式 */
-        .section {
-            margin-bottom: 2.5rem;
-        }
-        .section-title {
-            font-size: 1.6rem;
-            font-weight: 600;
-            margin-bottom: 1.2rem;
-            border-left: 5px solid #2c7a6e;
-            padding-left: 1rem;
-            color: #1f2c38;
-        }
-        /* 自我评价 */
-        .bio-text {
-            background-color: #f9fafb;
-            padding: 1.2rem 1.5rem;
-            border-radius: 20px;
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 800;
             font-size: 0.98rem;
-            line-height: 1.65;
-            border: 1px solid #eef2f8;
+            text-decoration: none;
         }
-        /* 标签 */
-        .tags {
+        .brand .logo {
+            width: 26px;
+            height: 26px;
+            border-radius: 7px;
+            background: linear-gradient(135deg, var(--accent), #7c3aed);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.82rem;
+            font-weight: 800;
+        }
+        .brand .tag {
+            font-size: 0.72rem;
+            color: var(--muted);
+            font-weight: 500;
+            margin-left: 0.2rem;
+        }
+
+        .nav-tabs { display: flex; gap: 0.3rem; align-items: center; }
+        .nav-tabs a {
+            text-decoration: none;
+            font-size: 0.85rem;
+            color: var(--muted);
+            padding: 0.4rem 0.85rem;
+            border-radius: 9px;
+            transition: all 0.15s;
+        }
+        .nav-tabs a:hover { color: var(--ink); background: #eef0f4; }
+        .nav-cta {
+            margin-left: 0.6rem;
+            background: var(--ink);
+            color: #fff !important;
+            font-weight: 600;
+        }
+        .nav-cta:hover { background: var(--accent) !important; }
+
+        /* ============ Hero ============ */
+        .hero {
+            padding: 3rem 0 2rem;
             display: flex;
             flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+        .hero .title-block h1 {
+            font-size: clamp(2rem, 5vw, 2.6rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
             gap: 0.7rem;
         }
-        .tag {
-            background-color: #eef2fa;
-            color: #1e4663;
-            padding: 0.4rem 1rem;
-            border-radius: 40px;
-            font-size: 0.85rem;
-            font-weight: 500;
-        }
-        .tag-desc {
-            font-size: 0.85rem;
-            color: #4a627a;
-            margin-top: 0.3rem;
-            margin-left: 0.3rem;
-        }
-        /* 成果列表 */
-        .achievements-list, .insight-list {
-            list-style: none;
-            background: #ffffff;
-            border-radius: 20px;
-            border: 1px solid #eef2f6;
-            padding: 0.8rem 1.2rem;
-        }
-        .achievements-list li, .insight-list li {
-            padding: 0.7rem 0;
-            border-bottom: 1px solid #edf2f7;
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            font-size: 0.95rem;
-        }
-        .achievements-list li:last-child, .insight-list li:last-child {
-            border-bottom: none;
-        }
-        .achievements-list li::before, .insight-list li::before {
-            content: "✓";
-            color: #2c7a6e;
-            font-weight: bold;
-            flex-shrink: 0;
-        }
-        /* 工作经历 */
-        .exp-item {
-            margin-bottom: 1.6rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid #eef2f6;
-        }
-        .exp-header {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 0.5rem;
-        }
-        .exp-title {
+        .hero .title-block h1 .live {
+            font-size: 0.72rem;
             font-weight: 700;
-            font-size: 1.05rem;
-            color: #1e4663;
+            color: var(--green);
+            background: var(--green-soft);
+            padding: 0.18rem 0.6rem;
+            border-radius: 30px;
+            letter-spacing: 0.04em;
         }
-        .exp-date {
-            color: #6c86a3;
-            font-size: 0.8rem;
-        }
-        .exp-desc {
-            color: #334e68;
-            margin-top: 0.3rem;
-            padding-left: 0.2rem;
-            font-size: 0.92rem;
-            line-height: 1.55;
-        }
-        .exp-desc ul {
-            margin-left: 1.2rem;
-            margin-top: 0.3rem;
-        }
-        /* 项目表格样式 */
-        .projects-table-wrapper {
-            overflow-x: auto;
-        }
-        .projects-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.9rem;
-            min-width: 500px;
-        }
-        .projects-table th, .projects-table td {
-            border: 1px solid #e2e8f0;
-            padding: 0.8rem 0.6rem;
-            text-align: left;
-            vertical-align: top;
-        }
-        .projects-table th {
-            background-color: #f8fafc;
-            font-weight: 600;
-            color: #1e4663;
-        }
-        .projects-table td:first-child, .projects-table th:first-child {
-            font-weight: 500;
-        }
-        /* 工具技能网格 */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
-            gap: 0.8rem;
-            background: #fafcfd;
-            padding: 1rem;
-            border-radius: 20px;
-            border: 1px solid #eef2f6;
-        }
-        .skill-cat {
-            font-weight: 700;
-            color: #2c7a6e;
-            margin-bottom: 0.3rem;
-        }
-        .skill-items {
-            font-size: 0.85rem;
-            color: #2c3e50;
-            line-height: 1.5;
-        }
-        /* 文章链接 */
-        .articles-list {
-            list-style: none;
-        }
-        .articles-list li {
-            margin-bottom: 0.8rem;
-        }
-        .article-link {
-            text-decoration: none;
-            font-weight: 500;
-            color: #236b5e;
-            border-bottom: 1px solid #cbdde6;
+        .hero .title-block .sub {
+            margin-top: 0.5rem;
+            color: var(--muted);
             font-size: 1rem;
         }
-        /* 底部 */
-        .footer {
-            margin-top: 3rem;
-            padding: 1.8rem 0 1rem;
-            border-top: 1px solid #eef2f6;
-            text-align: center;
-            background: #fafcfd;
-            border-radius: 28px;
+        .hero .title-block .sub b { color: var(--ink); }
+        .hero .insider {
+            margin-top: 0.7rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #fff;
+            background: linear-gradient(135deg, #b45309, #d97706);
+            padding: 0.3rem 0.9rem;
+            border-radius: 30px;
         }
-        .contact-info {
+        .hero .seek {
+            margin-top: 0.6rem;
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--accent-soft);
+            padding: 0.22rem 0.85rem;
+            border-radius: 30px;
+        }
+        .period {
+            font-family: var(--mono);
+            font-size: 0.78rem;
+            color: var(--muted);
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 0.4rem 0.7rem;
+            white-space: nowrap;
+        }
+
+        /* ============ KPI ============ */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 0.9rem;
+            margin-bottom: 1.6rem;
+        }
+        .kpi {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 1.1rem 1.15rem;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.16s, box-shadow 0.16s;
+        }
+        .kpi:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+        .kpi .accent-bar {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+        }
+        .kpi .label {
+            font-size: 0.72rem;
+            color: var(--muted);
+            letter-spacing: 0.02em;
+        }
+        .kpi .num {
+            margin-top: 0.35rem;
+            font-family: var(--mono);
+            font-size: 1.55rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1;
+            font-variant-numeric: tabular-nums;
+        }
+        .kpi .num small { font-size: 0.85rem; font-weight: 700; }
+        .kpi .meta {
+            margin-top: 0.5rem;
+            font-size: 0.68rem;
+            color: var(--muted);
             display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1.2rem;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        .kpi .meta .up {
+            color: var(--green);
+            font-weight: 700;
+            background: var(--green-soft);
+            border-radius: 4px;
+            padding: 0 0.35rem;
+        }
+        .kpi .meta .up.alt { color: var(--accent); background: var(--accent-soft); }
+        .kpi .meta .up.ai { color: var(--purple); background: #f3efff; }
+
+        /* ============ 岗位匹配 ============ */
+        .fit-band {
+            background: linear-gradient(135deg, #14161c 0%, #27274a 55%, #3a2d66 100%);
+            color: #fff;
+            border-radius: var(--radius);
+            padding: 1.5rem 1.6rem;
+            margin-bottom: 1.6rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .fit-band::after {
+            content: "JD MATCH";
+            position: absolute;
+            right: 1rem;
+            bottom: -0.4rem;
+            font-family: var(--mono);
+            font-weight: 800;
+            font-size: 3rem;
+            letter-spacing: -0.02em;
+            color: rgba(255, 255, 255, 0.05);
+            line-height: 1;
+        }
+        .fit-band .fit-title {
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            color: #b9a8ff;
+            margin-bottom: 0.9rem;
+            text-transform: uppercase;
+        }
+        .fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem 1.5rem; position: relative; z-index: 1; }
+        .fit-item { display: flex; gap: 0.6rem; align-items: baseline; font-size: 0.9rem; }
+        .fit-item .d { color: rgba(255,255,255,0.65); flex-shrink: 0; }
+        .fit-item .v { color: #fff; font-weight: 600; }
+        .fit-item .v em { color: #ffd28a; font-style: normal; }
+
+        /* ============ 图表区 ============ */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            gap: 1.3rem;
+            margin-bottom: 1.6rem;
+        }
+        .panel {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 1.3rem 1.4rem;
+        }
+        .panel-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
             margin-bottom: 1rem;
         }
-        .contact-item {
-            color: #2c6e62;
-            background: #f0f5f9;
-            padding: 0.3rem 1rem;
-            border-radius: 40px;
-            font-size: 0.9rem;
+        .panel-head h3 { font-size: 0.95rem; font-weight: 700; }
+        .panel-head .hint {
+            font-size: 0.72rem;
+            color: var(--muted);
+            font-family: var(--mono);
         }
-        .social-links {
+        .chart-wrap { width: 100%; }
+        .chart-wrap svg { display: block; width: 100%; height: auto; }
+
+        .chart-legend {
             display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin-top: 0.6rem;
+            font-size: 0.74rem;
+            color: var(--muted);
         }
-        .social-link {
-            color: #3a6b5e;
-            text-decoration: none;
-            font-size: 0.9rem;
+        .chart-legend .key { display: inline-flex; align-items: center; gap: 0.35rem; }
+        .chart-legend .dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+        .bars { display: grid; gap: 0.85rem; margin-top: 0.3rem; }
+        .bar-row .bar-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.78rem;
+            color: var(--muted);
+            margin-bottom: 0.3rem;
         }
-        .copyright {
-            margin-top: 1.2rem;
-            font-size: 0.7rem;
-            color: #8ba0bc;
+        .bar-row .bar-label b { color: var(--ink); font-family: var(--mono); }
+        .bar-track {
+            height: 8px;
+            background: #eef0f4;
+            border-radius: 5px;
+            overflow: hidden;
         }
-        @media (max-width: 640px) {
-            .container { padding: 1.2rem; }
-            .hero h1 { font-size: 2rem; }
-            .section-title { font-size: 1.4rem; }
+        .bar-fill {
+            height: 100%;
+            border-radius: 5px;
+            width: 0;
+            transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
         }
-        hr {
-            margin: 0.5rem 0;
+
+        /* ============ GEO 亮点 ============ */
+        .geo-strip {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.9rem;
+            margin-bottom: 1.6rem;
         }
-        .subnote {
-            font-size: 0.8rem;
-            color: #6c86a3;
+        .geo-item {
+            background: linear-gradient(135deg, #14161c 0%, #2a2140 100%);
+            color: #fff;
+            border-radius: var(--radius);
+            padding: 1.1rem 1.2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .geo-item .tag {
+            font-family: var(--mono);
+            font-size: 0.66rem;
+            letter-spacing: 0.1em;
+            color: #b9a8ff;
+        }
+        .geo-item .big {
+            margin-top: 0.4rem;
+            font-family: var(--mono);
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.1;
+        }
+        .geo-item .txt {
             margin-top: 0.3rem;
+            font-size: 0.76rem;
+            color: rgba(255,255,255,0.72);
+            line-height: 1.55;
+        }
+        .geo-item .ghost {
+            position: absolute;
+            right: 0.7rem;
+            bottom: 0.1rem;
+            font-family: var(--mono);
+            font-weight: 800;
+            font-size: 2.6rem;
+            color: rgba(255,255,255,0.05);
+            line-height: 1;
+        }
+
+        /* ============ 区块头 ============ */
+        .section-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 1rem;
+            margin: 2.6rem 0 1.2rem;
+        }
+        .section-head h2 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+        }
+        .section-head h2 .id {
+            font-family: var(--mono);
+            font-size: 0.8rem;
+            color: var(--muted);
+            font-weight: 500;
+            margin-right: 0.5rem;
+        }
+        .section-head .more {
+            font-size: 0.82rem;
+            color: var(--accent);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .section-head .more:hover { text-decoration: underline; }
+
+        /* ============ 项目 ============ */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.1rem;
+        }
+        .p-card {
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 1px solid var(--line);
+            box-shadow: var(--shadow);
+            transition: transform 0.16s, box-shadow 0.16s;
+            background: var(--card);
+        }
+        .p-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+        .p-card .head { height: 6px; }
+        .p-card .body { padding: 1.1rem 1.25rem 1.25rem; }
+        .p-card .top-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+        .p-card .emoji { font-size: 1.4rem; }
+        .p-card h3 { font-size: 1.02rem; font-weight: 700; }
+        .p-card .chip {
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 0.14rem 0.55rem;
+            border-radius: 30px;
+            white-space: nowrap;
+        }
+        .p-card .metric {
+            margin-top: 0.7rem;
+            font-family: var(--mono);
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-variant-numeric: tabular-nums;
+        }
+        .p-card .metric small { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
+        .p-card .desc {
+            margin-top: 0.4rem;
+            font-size: 0.84rem;
+            color: var(--muted);
+            line-height: 1.65;
+        }
+        .p-card .desc a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .p-card .desc a:hover { text-decoration: underline; }
+        .p-card .bar-track { margin-top: 0.8rem; height: 6px; }
+        .p-card .status {
+            margin-top: 0.6rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+        .p-card .status .pulse {
+            width: 7px; height: 7px; border-radius: 50%;
+            background: var(--green);
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse { 0%{box-shadow:0 0 0 0 rgba(15,157,107,0.4)} 70%{box-shadow:0 0 0 6px rgba(15,157,107,0)} 100%{box-shadow:0 0 0 0 rgba(15,157,107,0)} }
+
+        /* ============ 时间线 ============ */
+        .timeline {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 1.6rem 1.6rem 0.6rem;
+        }
+        .tl-row {
+            display: grid;
+            grid-template-columns: 96px 1fr;
+            gap: 1.4rem;
+            position: relative;
+            padding-bottom: 1.4rem;
+        }
+        .tl-row:not(:last-child)::before {
+            content: "";
+            position: absolute;
+            left: 44px;
+            top: 18px;
+            bottom: 0;
+            width: 2px;
+            background: var(--line);
+        }
+        .tl-row .year {
+            font-family: var(--mono);
+            font-weight: 800;
+            font-size: 0.95rem;
+            color: var(--muted);
+            text-align: right;
+            position: relative;
+            padding-right: 1.2rem;
+        }
+        .tl-row .year::after {
+            content: "";
+            position: absolute;
+            right: 4px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 2px var(--accent);
+            z-index: 1;
+        }
+        .tl-row.hot .year::after { background: var(--green); box-shadow: 0 0 0 2px var(--green); }
+        .tl-row .items { padding-top: 0.1rem; }
+        .tl-item {
+            margin-bottom: 0.8rem;
+            padding-left: 0.9rem;
+            border-left: 2px solid var(--line);
+        }
+        .tl-item .t { font-size: 0.95rem; font-weight: 700; }
+        .tl-item .t .res { color: var(--green); font-weight: 800; }
+        .tl-item .d { font-size: 0.82rem; color: var(--muted); }
+
+        /* ============ 文章 ============ */
+        .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+        .pill {
+            background: var(--card);
+            border: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.15s;
+            font-family: inherit;
+        }
+        .pill:hover { border-color: var(--accent); color: var(--accent); }
+        .pill.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+        .post-list { display: grid; gap: 0.8rem; }
+        .post-row {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            padding: 0.95rem 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+            text-decoration: none;
+            transition: all 0.15s;
+        }
+        .post-row:hover { border-color: var(--accent); transform: translateX(3px); }
+        .post-row .id {
+            font-family: var(--mono);
+            font-size: 0.78rem;
+            color: var(--muted);
+            flex-shrink: 0;
+        }
+        .post-row .t {
+            flex: 1;
+            font-size: 0.94rem;
+            font-weight: 700;
+            line-height: 1.45;
+            min-width: 0;
+        }
+        .post-row:hover .t { color: var(--accent); }
+        .post-row .cat {
+            flex-shrink: 0;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 0.14rem 0.55rem;
+            border-radius: 30px;
+            white-space: nowrap;
+        }
+        .post-row .date {
+            flex-shrink: 0;
+            font-family: var(--mono);
+            font-size: 0.76rem;
+            color: var(--muted);
+        }
+
+        .cat.geo { color: var(--purple); background: #f3efff; }
+        .cat.review { color: var(--green); background: var(--green-soft); }
+        .cat.work { color: var(--sky); background: var(--sky-soft); }
+
+        /* ============ 能力 ============ */
+        .skills-wrap { display: grid; grid-template-columns: 3fr 2fr; gap: 1.3rem; }
+        .skill-tag {
+            display: inline-block;
+            font-size: 0.82rem;
+            color: var(--ink);
+            background: #eef0f4;
+            border-radius: 8px;
+            padding: 0.28rem 0.8rem;
+            margin: 0.16rem 0.14rem;
+            font-weight: 500;
+            transition: all 0.15s;
+        }
+        .skill-tag:hover { background: var(--accent-soft); color: var(--accent); }
+        .skill-group { margin-bottom: 0.7rem; }
+        .skill-group .glabel {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--muted);
+            letter-spacing: 0.04em;
+            margin-bottom: 0.2rem;
+        }
+        .skill-block ul { list-style: none; }
+        .skill-block li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.55rem 0;
+            border-bottom: 1px dashed var(--line);
+            font-size: 0.88rem;
+        }
+        .skill-block li:last-child { border-bottom: none; }
+        .skill-block li .pct {
+            font-family: var(--mono);
+            font-size: 0.78rem;
+            color: var(--muted);
+        }
+        .skill-block li .track { flex: 0 0 90px; height: 6px; }
+        .honor {
+            margin-top: 1.3rem;
+            padding-top: 1rem;
+            border-top: 1px dashed var(--line);
+            font-size: 0.78rem;
+            color: var(--muted);
+        }
+        .honor b { color: var(--ink); }
+
+        /* ============ CTA ============ */
+        .cta {
+            margin: 2.6rem 0 2rem;
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: linear-gradient(135deg, #14161c 0%, #27274a 55%, #3a2d66 100%);
+            color: #fff;
+            padding: 2.6rem 2rem;
+            text-align: center;
+            position: relative;
+        }
+        .cta::after {
+            content: "AI CONTENT";
+            position: absolute;
+            right: 1.2rem;
+            bottom: 0.4rem;
+            font-family: var(--mono);
+            font-weight: 800;
+            font-size: 3rem;
+            letter-spacing: -0.02em;
+            color: rgba(255, 255, 255, 0.06);
+            line-height: 1;
+        }
+        .cta h2 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.01em; }
+        .cta p { color: rgba(255, 255, 255, 0.7); margin-top: 0.5rem; font-size: 0.95rem; }
+        .cta .links {
+            margin-top: 1.6rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.7rem;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 0.6rem 1.3rem;
+            border-radius: 30px;
+            border: 1px solid transparent;
+            transition: all 0.15s;
+        }
+        .btn-primary { background: #fff; color: #14161c; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.25); }
+        .btn-ghost { background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(255,255,255,0.25); }
+        .btn-ghost:hover { background: rgba(255,255,255,0.18); }
+
+        /* ============ 页脚 ============ */
+        .footer {
+            text-align: center;
+            padding: 1.2rem 0 2.2rem;
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+        .footer .motto { color: var(--ink); font-weight: 600; margin-bottom: 0.2rem; }
+        .footer .mono-note { font-family: var(--mono); font-size: 0.72rem; }
+
+        /* ============ 动画 ============ */
+        .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .reveal.visible { opacity: 1; transform: none; }
+        @media (prefers-reduced-motion: reduce) {
+            .reveal { opacity: 1; transform: none; transition: none; }
+            html { scroll-behavior: auto; }
+            .bar-fill { transition: none; }
+        }
+
+        /* ============ 响应式 ============ */
+        @media (max-width: 980px) {
+            .kpi-grid { grid-template-columns: repeat(3, 1fr); }
+            .project-grid { grid-template-columns: repeat(2, 1fr); }
+            .grid-2 { grid-template-columns: 1fr; }
+            .geo-strip { grid-template-columns: repeat(3, 1fr); }
+            .fit-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 700px) {
+            .nav-tabs a:not(.nav-cta) { display: none; }
+            .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+            .project-grid { grid-template-columns: 1fr; }
+            .skills-wrap { grid-template-columns: 1fr; }
+            .geo-strip { grid-template-columns: 1fr; }
+            .tl-row { grid-template-columns: 72px 1fr; }
+            .post-row { flex-wrap: wrap; gap: 0.4rem; }
+            .post-row .cat, .post-row .date { display: none; }
+            .hero { padding: 2rem 0 1.5rem; }
         }
     </style>
 </head>
 <body>
-<div class="container">
-    <div class="hero">
-        <h1>何雪红</h1>
-        <div class="tagline">GEO优化师 / 7年内容运营</div>
-    </div>
 
-    <!-- 自我评价 -->
-    <div class="section">
-        <div class="section-title">自我评价</div>
-        <div class="bio-text">
-            <p>7年互联网内容/运营经验，横跨SEO、公众号矩阵、B端产品运营、个人项目。</p>
-            <p style="margin-top: 8px;">近半年专注GEO（生成式引擎优化）研究，熟悉千问、元宝、豆包、DeepSeek等AI平台的引用机制，有被多个平台引用的实操案例。擅长通过内容优化获取流量——无论是微信搜一搜、百度搜索，还是AI推荐。</p>
-            <p style="margin-top: 8px;">学习能力强，商业嗅觉敏锐，看到新机会会主动学习试错。</p>
-        </div>
-    </div>
-
-    <!-- 核心能力 详细标签 -->
-    <div class="section">
-        <div class="section-title">核心能力</div>
-        <div class="tags">
-            <span class="tag">GEO优化</span>
-            <span class="tag">微信生态运营</span>
-            <span class="tag">内容平台矩阵</span>
-            <span class="tag">SEO/内容增长</span>
-            <span class="tag">AI工具应用</span>
-        </div>
-        <div class="tag-desc">
-            · GEO优化：熟悉千问、元宝、豆包、DeepSeek等AI平台的引用机制，有被多个平台引用的实操案例。<br>
-            · 微信生态运营：精通微信搜一搜流量获取，运营过5个万粉公众号（含ChatGPT热点号近4万粉）。<br>
-            · 内容平台矩阵：深度运营过小红书（七八千粉）、视频号（三千粉）、知乎、CSDN、阿里云、搜狐号等15+平台。<br>
-            · SEO/内容增长：3年网站编辑/SEO经验，曾将网站权重从2提升到4，收录率80%。<br>
-            · AI工具应用：熟练使用DeepSeek、ChatGPT进行内容生成与需求分析，能用AI编程工具辅助搭建网站。
-        </div>
-    </div>
-
-    <!-- GEO关键成果 -->
-    <div class="section">
-        <div class="section-title">GEO关键成果</div>
-        <ul class="achievements-list">
-            <li>文章《GEO怎么做？从0开始的五步法》被千问在“GEO学习”“GEO入门”“GEO优化怎么做”三个关键词下引用，其中“GEO优化怎么做”排名第1</li>
-            <li>问一问回答《GEO和SEO有什么区别？》曝光量4472，被搜一搜收录</li>
-            <li>独立完成千问、元宝、文心一言三大AI平台在“GEO学习”“GEO入门”“GEO优化怎么做”三个关键词下的引用来源分析，总结出各平台的内容偏好规律（千问偏好CSDN、元宝偏好微信公众号、文心偏好网易号）</li>
-            <li>实测18个内容平台对微信、链接、AI内容的审核规则，形成平台发布“避坑指南”</li>
-        </ul>
-    </div>
-
-    <!-- 工作经历 详细版 -->
-    <div class="section">
-        <div class="section-title">工作经历</div>
-        <div class="exp-item">
-            <div class="exp-header"><span class="exp-title">福建尚汇信息科技有限公司 · 内容运营</span><span class="exp-date">2021.07 - 2022.03</span></div>
-            <div class="exp-desc">
-                · 负责B端产品“食堂有饭”的公众号运营与知乎平台内容策划<br>
-                · 基于用户生命周期做精细化运营，策划活动方案并落地执行<br>
-                · 配合技术团队进行产品功能测试，收集用户反馈，协助产品迭代<br>
-                · 定期进行渠道数据汇总分析，优化投放渠道与转化路径，实现每月新增300+单位试用
-            </div>
-        </div>
-        <div class="exp-item">
-            <div class="exp-header"><span class="exp-title">厦门优悦网络科技有限公司 · 网站编辑、SEO主管</span><span class="exp-date">2018.05 - 2019.10</span></div>
-            <div class="exp-desc">
-                · 作为网站编辑，每天搜集、整理、撰写行业资讯、装修案例等文章，网站收录率80%<br>
-                · 负责网站友情链接交换和更新<br>
-                · 2019年3月晋升SEO主管，搭建网站地图、标签索引，网站权重从2提升到4<br>
-                · 策划网站轮播图活动，与设计部门配合，提升访客转化与订单量
-            </div>
-        </div>
-        <div class="exp-item">
-            <div class="exp-header"><span class="exp-title">惠安艾加教育咨询有限公司 · 运营</span><span class="exp-date">2020.03 - 2020.09</span></div>
-            <div class="exp-desc">
-                · 负责公众号内容策划，撰写考试资讯、政策信息、学科知识、营销软文<br>
-                · 学习线上营销工具，实践裂变玩法与社群运营，辅助招生部门
-            </div>
-        </div>
-    </div>
-
-    <!-- 个人项目 表格形式 包含时间/成果 -->
-    <div class="section">
-        <div class="section-title">个人项目</div>
-        <div class="projects-table-wrapper">
-            <table class="projects-table">
-                <thead>
-                    <tr><th>项目</th><th>时间</th><th>成果</th></tr>
-                </thead>
-                <tbody>
-                    <tr><td>GEO学习与实践</td><td>2026.03 - 至今</td><td>13天内产出3篇长文、11篇图文，被千问、元宝、豆包等AI平台引用</td></tr>
-                    <tr><td>公众号矩阵（微信SEO）</td><td>2022-2025</td><td>通过账号命名+内容优化，运营5个万粉公众号（含ChatGPT热点号近4万粉，被封前积累8个群聊+3000+个人好友）</td></tr>
-                    <tr><td>本地同城号</td><td>2023-2024</td><td>运营本地同城号，小红书七八千粉，视频号三千粉</td></tr>
-                    <tr><td>ChatGPT+AI绘画</td><td>2022.11 - 2023.04</td><td>抢注ChatGPT相关公众号，短期内积累近4万粉丝，通过教程和账号售卖变现数万元</td></tr>
-                    <tr><td>外卖CPS</td><td>2020.12 - 至今</td><td>利用SEO思维提前布局微信公众号关键词，目前带来持续稳定的被动收益</td></tr>
-                    <tr><td>闲鱼无货源</td><td>2022.05 - 2023.07</td><td>操作3个闲鱼号，销售户外用品、家具、工业货架，总销售额39万，利润近8万</td></tr>
-                    <tr><td>出海网站</td><td>2025 - 至今</td><td>用AI编程工具搭建出海网站，能使用Semrush、SimilarWeb、Google Search Console等工具进行基础分析</td></tr>
-                    <tr><td>爱范儿“知晓程序”</td><td>2017.03 - 2019.09</td><td>受邀撰写19篇小程序评测文章，在官方公众号发布后阅读量均在一万左右</td></tr>
-                </tbody>
-            </table>
-        </div>
-    </div>
-
-    <!-- 文章精选 -->
-    <div class="section">
-        <div class="section-title">文章精选</div>
-        <ul class="articles-list">
-            <li><a class="article-link" href="#">《GEO怎么做？从0开始的五步法》</a></li>
-            <li><a class="article-link" href="#">《当豆包开始卖货，你的品牌在AI推荐名单上吗？》</a></li>
-            <li><a class="article-link" href="#">《GEO和SEO有什么区别？》</a><span style="font-size:0.75rem; margin-left:8px;">（问一问爆款，曝光量4472）</span></li>
-        </ul>
-    </div>
-
-    <!-- 获奖与证书 -->
-    <div class="section">
-        <div class="section-title">获奖与证书</div>
-        <ul class="insight-list">
-            <li>第四届中国大学生新媒体创意大赛 最佳原创作品奖（作品《茶味人生》）</li>
-            <li>大学英语四级（CET4）通过</li>
-            <li>国家计算机一级通过</li>
-        </ul>
-    </div>
-
-    <!-- 工具技能 -->
-    <div class="section">
-        <div class="section-title">工具技能</div>
-        <div class="skills-grid">
-            <div><div class="skill-cat">办公软件</div><div class="skill-items">Word、Excel、PPT、印象笔记、幕布</div></div>
-            <div><div class="skill-cat">设计/剪辑</div><div class="skill-items">Photoshop、Illustrator、InDesign、Premier、剪映、稿定设计、美图秀秀</div></div>
-            <div><div class="skill-cat">内容工具</div><div class="skill-items">135编辑器、秀米、兔展</div></div>
-            <div><div class="skill-cat">AI工具</div><div class="skill-items">DeepSeek、ChatGPT、Midjourney、Coze（探索中）</div></div>
-            <div><div class="skill-cat">数据分析</div><div class="skill-items">Google Analytics、Google Search Console、Semrush、SimilarWeb（基础使用）</div></div>
-            <div><div class="skill-cat">其他</div><div class="skill-items">RPA、Python（学习中）</div></div>
-        </div>
-    </div>
-
-    <!-- 底部联系方式 -->
-    <div class="footer">
-        <div class="contact-info">
-            <span class="contact-item">📧 903536006@qq.com</span>
-            <span class="contact-item">📢 公众号：GEO怎么做</span>
-            <span class="contact-item">📱 小红书：b224422dd</span>
-        </div>
-        <div class="social-links">
-            <a href="#" class="social-link">🌐 geo224.com</a>
-        </div>
-        <div class="copyright">
-            © 2025 何雪红 · GEO优化师 | 基于DeepSeek生成 | 数据真实可查
+<!-- 顶栏 -->
+<div class="topbar">
+    <div class="container">
+        <a class="brand" href="#top">
+            <span class="logo">4</span>
+            <span>何雪红 · 二二得四</span>
+            <span class="tag">/ AI内容运营</span>
+        </a>
+        <div class="nav-tabs">
+            <a href="#fit">匹配</a>
+            <a href="#geo">GEO</a>
+            <a href="#projects">项目</a>
+            <a href="#path">路径</a>
+            <a href="#skills">能力</a>
+            <a class="nav-cta" href="mailto:903536006@qq.com">联系我</a>
         </div>
     </div>
 </div>
+
+<div class="container" id="top">
+
+    <!-- 概览 -->
+    <header class="hero reveal">
+        <div class="title-block">
+            <h1>何雪红 · 二二得四 <span class="live">● 求职中</span></h1>
+            <p class="sub">7年内容/运营 · <b>AI内容创作</b> · <b>私域转化</b> · <b>GEO实战</b> —— 用数据说话、可验证的成长</p>
+            <span class="insider">🏆 生财有术老圈友 · 6个项目实战</span>
+            <br>
+            <span class="seek">求职方向：AI内容运营 · 知识付费 · 私域转化 @ 内容/AI/知识付费公司</span>
+        </div>
+        <div class="period">CAREER · 2017 → 2026</div>
+    </header>
+
+    <!-- KPI -->
+    <section id="kpi" class="reveal">
+        <div class="kpi-grid">
+            <div class="kpi">
+                <div class="accent-bar" style="background:var(--accent)"></div>
+                <div class="label">内容/运营经验</div>
+                <div class="num">7年</div>
+                <div class="meta"><span class="up alt">资历</span>2017 至今</div>
+            </div>
+            <div class="kpi">
+                <div class="accent-bar" style="background:var(--purple)"></div>
+                <div class="label">文章被AI平台引用</div>
+                <div class="num">✓</div>
+                <div class="meta"><span class="up ai">GEO</span>曾达关键词第1</div>
+            </div>
+            <div class="kpi">
+                <div class="accent-bar" style="background:var(--green)"></div>
+                <div class="label">外卖CPS · 累计佣金</div>
+                <div class="num">24万+</div>
+                <div class="meta"><span class="up">↑ 被动</span>月入 4000-5000</div>
+            </div>
+            <div class="kpi">
+                <div class="accent-bar" style="background:var(--amber)"></div>
+                <div class="label">万粉公众号矩阵</div>
+                <div class="num">5个</div>
+                <div class="meta"><span class="up alt">微信SEO</span>ChatGPT号近4万粉</div>
+            </div>
+            <div class="kpi">
+                <div class="accent-bar" style="background:var(--sky)"></div>
+                <div class="label">AI插件/应用出海</div>
+                <div class="num">20+</div>
+                <div class="meta"><span class="up ai">AI编程</span>商业化探索中</div>
+            </div>
+            <div class="kpi">
+                <div class="accent-bar" style="background:var(--red)"></div>
+                <div class="label">私域沉淀</div>
+                <div class="num">3000+</div>
+                <div class="meta"><span class="up alt">微信</span>8个社群 · 朋友圈转化</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 岗位匹配 -->
+    <section id="fit" class="reveal">
+        <div class="fit-band">
+            <div class="fit-title">✦ 与「AI内容运营」岗位的匹配 —— 职责 → 我的实战证据</div>
+            <div class="fit-grid">
+                <div class="fit-item"><span class="d">AI/商业内容策划</span><span class="v">→ 信源分析定优先级 · 内容被千问/元宝/豆包引用 · 自研情报工具</span></div>
+                <div class="fit-item"><span class="d">公众号/知识星球运营</span><span class="v">→ 5个万粉号 · 微信SEO搜一搜</span></div>
+                <div class="fit-item"><span class="d">私域转化内容</span><span class="v">→ <em>8社群+3000好友</em> · 朋友圈文案 · AI内容分享/AI画图社群/AI账号买卖</span></div>
+                <div class="fit-item"><span class="d">主理人/IP代笔</span><span class="v">→ 多项目复盘 · 内容结构化 · 观点提炼</span></div>
+                <div class="fit-item"><span class="d">嘉宾对接·内容共创</span><span class="v">→ 采访 <em>23位</em> Vlog博主 · 素材提炼成稿</span></div>
+                <div class="fit-item"><span class="d">AI工具内容提效</span><span class="v">→ DeepSeek/ChatGPT/Claude 重度用户 · 插件开发</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 图表区 -->
+    <div class="grid-2 reveal">
+        <div class="panel">
+            <div class="panel-head">
+                <h3>内容创作 · 实战路径</h3>
+                <span class="hint">2017 → 2026</span>
+            </div>
+            <div class="chart-wrap">
+                <svg viewBox="0 0 640 240" role="img" aria-label="内容创作实战路径">
+                    <defs>
+                        <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.28"/>
+                            <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.02"/>
+                        </linearGradient>
+                        <linearGradient id="area2" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#0f9d6b" stop-opacity="0.22"/>
+                            <stop offset="100%" stop-color="#0f9d6b" stop-opacity="0.02"/>
+                        </linearGradient>
+                    </defs>
+                    <g stroke="#eef0f4" stroke-width="1">
+                        <line x1="40" y1="20" x2="620" y2="20"/>
+                        <line x1="40" y1="65" x2="620" y2="65"/>
+                        <line x1="40" y1="110" x2="620" y2="110"/>
+                        <line x1="40" y1="155" x2="620" y2="155"/>
+                        <line x1="40" y1="200" x2="620" y2="200"/>
+                    </g>
+                    <line x1="40" y1="200" x2="620" y2="200" stroke="#d8dbe3" stroke-width="1.5"/>
+                    <path d="M40 200 L120 196 L200 184 L280 162 L360 128 L440 96 L520 52 L620 18 L620 200 Z" fill="url(#area)"/>
+                    <path d="M40 200 L120 198 L200 190 L280 174 L360 150 L440 122 L520 92 L620 58 L620 200 Z" fill="url(#area2)"/>
+                    <polyline points="40,200 120,196 200,184 280,162 360,128 440,96 520,52 620,18" fill="none" stroke="#4f46e5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polyline points="40,200 120,198 200,190 280,174 360,150 440,122 520,92 620,58" fill="none" stroke="#0f9d6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <g fill="#fff" stroke="#4f46e5" stroke-width="2.5">
+                        <circle cx="120" cy="196" r="4"/>
+                        <circle cx="280" cy="162" r="4"/>
+                        <circle cx="440" cy="96" r="4"/>
+                    </g>
+                    <circle cx="620" cy="18" r="6" fill="#4f46e5"/>
+                    <g font-size="11" fill="#8a909c" font-family="monospace" text-anchor="middle">
+                        <text x="40" y="222">2017</text>
+                        <text x="200" y="222">2019</text>
+                        <text x="360" y="222">2022</text>
+                        <text x="520" y="222">2024</text>
+                        <text x="620" y="222">2026</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="chart-legend">
+                <span class="key"><span class="dot" style="background:#4f46e5"></span>内容/运营积累</span>
+                <span class="key"><span class="dot" style="background:#0f9d6b"></span>变现结果</span>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-head">
+                <h3>内容分发能力</h3>
+                <span class="hint">多平台实战</span>
+            </div>
+            <div class="bars">
+                <div class="bar-row">
+                    <div class="bar-label"><span>微信生态（公众号 · 视频号 · 朋友圈）</span><b>90%</b></div>
+                    <div class="bar-track"><div class="bar-fill" data-w="90%" style="background:var(--accent)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>知识星球 · 社群 · 私域</span><b>85%</b></div>
+                    <div class="bar-track"><div class="bar-fill" data-w="85%" style="background:var(--purple)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>小红书 · B站</span><b>80%</b></div>
+                    <div class="bar-track"><div class="bar-fill" data-w="80%" style="background:var(--green)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>知乎 · CSDN · 搜狐</span><b>72%</b></div>
+                    <div class="bar-track"><div class="bar-fill" data-w="72%" style="background:var(--amber)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>AI 平台（国内：千问/元宝/豆包/DeepSeek · 国外：ChatGPT/Gemini/Claude）</span><b>65%</b></div>
+                    <div class="bar-track"><div class="bar-fill" data-w="65%" style="background:var(--sky)"></div></div>
+                </div>
+                <div class="bar-row">
+                    <div class="bar-label"><span>海外（YouTube/Reddit/X/GitHub/谷歌应用商店）</span><b>40%</b></div>
+                    <div class="bar-track"><div class="bar-fill" data-w="40%" style="background:var(--red)"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GEO 亮点 -->
+    <section id="geo">
+        <div class="section-head reveal">
+            <h2><span class="id">01 /</span>GEO 内容 · 2个月被AI平台引用</h2>
+            <span class="more">2026.03-05 期间战绩</span>
+        </div>
+        <div class="geo-strip reveal">
+            <div class="geo-item">
+                <div class="tag">KEYWORD RANK</div>
+                <div class="big">#1</div>
+                <div class="txt">做GEO期间，文章被千问引用，「GEO优化怎么做」曾做到排名第1</div>
+                <div class="ghost">G</div>
+            </div>
+            <div class="geo-item">
+                <div class="tag">PLATFORM INSIGHT</div>
+                <div class="big">3平台</div>
+                <div class="txt">实测千问/元宝/文心一言引用偏好：千问爱CSDN、元宝爱微信、文心爱网易号</div>
+                <div class="ghost">I</div>
+            </div>
+            <div class="geo-item">
+                <div class="tag">AUDIT</div>
+                <div class="big">18平台</div>
+                <div class="txt">实测18个内容平台审核规则，沉淀发布「避坑指南」</div>
+                <div class="ghost">A</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目 -->
+    <section id="projects">
+        <div class="section-head reveal">
+            <h2><span class="id">02 /</span>核心项目</h2>
+            <a class="more" href="#articles">全部文章 →</a>
+        </div>
+        <div class="filters reveal" id="projFilters">
+            <button class="pill active" data-filter="all">全部</button>
+            <button class="pill" data-filter="ai">AI · 出海</button>
+            <button class="pill" data-filter="private">私域转化</button>
+            <button class="pill" data-filter="content">内容共创</button>
+            <button class="pill" data-filter="monetize">变现 · 微信</button>
+        </div>
+        <div class="project-grid" id="projGrid">
+            <div class="p-card reveal" data-cat="ai">
+                <div class="head" style="background:linear-gradient(90deg,#7c3aed,#a855f7)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">🧭</span>
+                        <span class="chip" style="background:#f3efff;color:var(--purple)">AI 能力 · 主攻</span>
+                    </div>
+                    <h3>GEO 内容增长 · 信源分析工作流</h3>
+                    <div class="metric">被AI引用<small> 千问/元宝/豆包</small></div>
+                    <p class="desc">按信源偏好定优先级注册平台、布局内容；Obsidian 四段管线知识库（素材→分类→写作→输出）；写 Python+Playwright 脚本一键分发多平台。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="92%" style="background:var(--purple)"></div></div>
+                </div>
+            </div>
+            <div class="p-card reveal" data-cat="ai">
+                <div class="head" style="background:linear-gradient(90deg,#d64545,#f87171)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">🔎</span>
+                        <span class="chip" style="background:#fdeaea;color:var(--red)">AI 工具 · 开发</span>
+                    </div>
+                    <h3>GEO 招投标情报站</h3>
+                    <div class="metric">31+<small> 项目 · 2000万+</small></div>
+                    <p class="desc">自研 GEO 招投标情报工具：收录31+真实项目覆盖23行业；爬虫+自动分析+可视化看板+PDF导出，粘贴公告即生成情报报告。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="78%" style="background:var(--red)"></div></div>
+                </div>
+            </div>
+            <div class="p-card reveal" data-cat="private">
+                <div class="head" style="background:linear-gradient(90deg,#0a7ea4,#38bdf8)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">💬</span>
+                        <span class="chip" style="background:var(--sky-soft);color:var(--sky)">私域实战</span>
+                    </div>
+                    <h3>私域转化内容生产</h3>
+                    <div class="metric">8社群<small> · 3000+好友</small></div>
+                    <p class="desc">做 ChatGPT 账号时导入的私域：做过 AI 内容分享、AI 画图社群体验、AI 账号买卖。朋友圈文案 · 社群话术 · 案例种草 · 用户分层话术，验证过"内容→信任→转化"链路。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="88%" style="background:var(--sky)"></div></div>
+                </div>
+            </div>
+            <div class="p-card reveal" data-cat="content">
+                <div class="head" style="background:linear-gradient(90deg,#b45309,#f59e0b)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">🎤</span>
+                        <span class="chip" style="background:var(--amber-soft);color:var(--amber)">访谈共创</span>
+                    </div>
+                    <h3>嘉宾对接 · 内容共创</h3>
+                    <div class="metric">23位<small> 博主</small></div>
+                    <p class="desc">利器xVLOG组织者，对接采访23位Vlog博主，把零散访谈提炼成可传播内容；爱范儿19篇小程序评测。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="82%" style="background:var(--amber)"></div></div>
+                </div>
+            </div>
+            <div class="p-card reveal" data-cat="monetize">
+                <div class="head" style="background:linear-gradient(90deg,#4f46e5,#7c3aed)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">🛒</span>
+                        <span class="chip" style="background:var(--accent-soft);color:var(--accent)">最高产出</span>
+                    </div>
+                    <h3>外卖CPS</h3>
+                    <div class="metric">¥24万+</div>
+                    <p class="desc">SEO 思维布局微信关键词，公众号躺赚被动收益，月入 4000-5000 持续至今。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="100%" style="background:var(--accent)"></div></div>
+                </div>
+            </div>
+            <div class="p-card reveal" data-cat="monetize">
+                <div class="head" style="background:linear-gradient(90deg,#0f9d6b,#14b8a6)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">📰</span>
+                        <span class="chip" style="background:var(--green-soft);color:var(--green)">微信SEO</span>
+                    </div>
+                    <h3>公众号矩阵</h3>
+                    <div class="metric">5个<small> 万粉号</small></div>
+                    <p class="desc">账号命名+内容优化抢占搜一搜流量；ChatGPT热点号近4万粉，被封前积累8个群聊+3000好友。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="90%" style="background:var(--green)"></div></div>
+                </div>
+            </div>
+            <div class="p-card reveal" data-cat="ai">
+                <div class="head" style="background:linear-gradient(90deg,#0a7ea4,#38bdf8)"></div>
+                <div class="body">
+                    <div class="top-row">
+                        <span class="emoji">🚀</span>
+                        <span class="chip" style="background:var(--sky-soft);color:var(--sky)">AI 能力 · 最新</span>
+                    </div>
+                    <h3>AI 出海应用</h3>
+                    <div class="metric">20+款<small> 插件/应用</small></div>
+                    <p class="desc">用 DeepSeek API + Claude Code 全流程开发；接触 YouTube/Reddit/GitHub/X 及谷歌应用商店海外运营。</p>
+                    <div class="bar-track"><div class="bar-fill" data-w="70%" style="background:var(--sky)"></div></div>
+                    <div class="status"><span class="pulse"></span>商业化验证中 · 诚实地探索</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成长路径 -->
+    <section id="path">
+        <div class="section-head reveal">
+            <h2><span class="id">03 /</span>成长路径</h2>
+        </div>
+        <div class="timeline reveal">
+            <div class="tl-row">
+                <div class="year">2017-2019</div>
+                <div class="items">
+                    <div class="tl-item">
+                        <div class="t">内容起点 · 爱范儿知晓程序 19 篇评测 <span class="res">阅读 5000-1w+</span></div>
+                        <div class="d">受邀撰稿 · 利器xVLOG 组织者，采访 23 位 Vlog 博主</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="t">网站编辑 → SEO主管 <span class="res">权重 2→4</span></div>
+                        <div class="d">厦门优保网络 · 收录率 80% · O2O SEO · 2019 晋升</div>
+                    </div>
+                </div>
+            </div>
+            <div class="tl-row">
+                <div class="year">2020-2022</div>
+                <div class="items">
+                    <div class="tl-item">
+                        <div class="t">外卖CPS 起步 <span class="res">累计 ¥24万+</span></div>
+                        <div class="d">SEO 布局微信关键词，做成持续被动收益</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="t">B端产品运营 <span class="res">月增 300+ 试用</span></div>
+                        <div class="d">福建尚汇「食堂有饭」· 用户生命周期精细化运营 · 配合产品迭代</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="t">闲鱼无货源 <span class="res">销售额 ¥39万</span></div>
+                        <div class="d">3个号 · 利润近8万 · 退场后复盘写透壁垒</div>
+                    </div>
+                </div>
+            </div>
+            <div class="tl-row">
+                <div class="year">2022-2025</div>
+                <div class="items">
+                    <div class="tl-item">
+                        <div class="t">公众号矩阵放量 <span class="res">5 个万粉号</span></div>
+                        <div class="d">ChatGPT热点号近4万粉 · 微信SEO 搜一搜流量</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="t">AI绘画<span class="res">热点内容</span></div>
+                        <div class="d">结合 AI 绘画生产热点内容</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="t">本地同城号<span class="res">小红书 · 视频号</span></div>
+                        <div class="d">运营本地同城号，小红书/视频号积累粉丝</div>
+                    </div>
+                </div>
+            </div>
+            <div class="tl-row hot">
+                <div class="year">2026</div>
+                <div class="items">
+                    <div class="tl-item">
+                        <div class="t">GEO 内容增长 <span class="res">2个月 · 内容被AI引用 · 曾达排名第1</span></div>
+                        <div class="d">2026.03-05 · 信源分析定平台优先级 · Obsidian 知识库管线 · Python 一键分发 · 3大AI平台引用偏好研究 · 18平台避坑指南</div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="t">AI 编程出海 <span class="res">20+ 款插件/应用 · 商业化验证中</span></div>
+                        <div class="d">零基础自学 AI 编程，验证「AI 降低个体生产力门槛」；DeepSeek API + Claude Code · 接触 YouTube/Reddit/GitHub/X/谷歌应用商店</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 文章 -->
+    <section id="articles">
+        <div class="section-head reveal">
+            <h2><span class="id">04 /</span>内容作品 · 文章</h2>
+        </div>
+        <div class="filters reveal" id="filters">
+            <button class="pill active" data-filter="all">全部</button>
+            <button class="pill" data-filter="geo">GEO研究</button>
+            <button class="pill" data-filter="review">复盘</button>
+            <button class="pill" data-filter="work">外部作品</button>
+        </div>
+        <div class="post-list reveal" id="postList">
+
+            <!-- GEO / AI 内容作品 -->
+            <a class="post-row" data-cat="geo" href="https://mp.weixin.qq.com/s/0LOTqzb5JLYzPzqrU1JpFw" target="_blank" rel="noopener">
+                <span class="id">G1</span>
+                <span class="t">我学GEO的第一天：原来AI搜东西和百度完全不一样</span>
+                <span class="cat geo">GEO研究</span>
+                <span class="date">2026.03</span>
+            </a>
+
+            <a class="post-row" data-cat="geo" href="https://mp.weixin.qq.com/s/4iJkuT-tNLe0CiYqJGfB8g" target="_blank" rel="noopener">
+                <span class="id">G2</span>
+                <span class="t">GEO怎么做？新手从0开始的五步法</span>
+                <span class="cat geo">GEO研究</span>
+                <span class="date">2026.04</span>
+            </a>
+
+            <a class="post-row" data-cat="geo" href="https://mp.weixin.qq.com/s/rRAdFE6K0USuIGlPYoI1_A" target="_blank" rel="noopener">
+                <span class="id">G3</span>
+                <span class="t">我学GEO第10天：被豆包引用了，还被千问、元宝认识了</span>
+                <span class="cat geo">GEO研究</span>
+                <span class="date">2026.04</span>
+            </a>
+
+            <a class="post-row" data-cat="geo" href="https://mp.weixin.qq.com/s/c6WSkGGGFQ0IYK3iVRylEw" target="_blank" rel="noopener">
+                <span class="id">G4</span>
+                <span class="t">做GEO优化第30天，我被AI认识了吗？真实数据+踩坑复盘</span>
+                <span class="cat geo">GEO研究</span>
+                <span class="date">2026.04</span>
+            </a>
+
+            <a class="post-row" data-cat="geo" href="https://mp.weixin.qq.com/s/3-0P-R9mC2SdRG6lQPWP2A" target="_blank" rel="noopener">
+                <span class="id">G5</span>
+                <span class="t">信源篇｜5大主流AI平台引用偏好研究报告</span>
+                <span class="cat geo">GEO研究</span>
+                <span class="date">2026.05.17</span>
+            </a>
+
+            <!-- 复盘（项目 + 认知） -->
+            <a class="post-row" data-cat="review" href="https://mp.weixin.qq.com/s/A3JbjQp_s2tlyXelxTAdkA" target="_blank" rel="noopener">
+                <span class="id">P1</span>
+                <span class="t">感谢生财有术，让我赚到工作之外的第一桶金</span>
+                <span class="cat review">复盘</span>
+                <span class="date">2026.05.15</span>
+            </a>
+
+            <a class="post-row" data-cat="review" href="https://mp.weixin.qq.com/s/GAcUFXZWt0E00j0OCD-2Ug" target="_blank" rel="noopener">
+                <span class="id">C1</span>
+                <span class="t">我靠“闲鱼抄作业”赚了8万，但退场后才明白：这行真正的壁垒不是选品</span>
+                <span class="cat review">复盘</span>
+                <span class="date">2026.05.19</span>
+            </a>
+
+            <a class="post-row" data-cat="review" href="https://mp.weixin.qq.com/s/js1mF9Y7ibOp3QrWEU7ZiQ" target="_blank" rel="noopener">
+                <span class="id">C2</span>
+                <span class="t">加入生财有术2年，我做了6个项目，说点掏心窝的大实话</span>
+                <span class="cat review">复盘</span>
+                <span class="date">2026.05.08</span>
+            </a>
+
+            <!-- 外部作品 -->
+            <a class="post-row" data-cat="work" href="http://www.ifanr.com/author/sophie" target="_blank" rel="noopener">
+                <span class="id">W1</span>
+                <span class="t">爱范儿 · 知晓程序 小程序体验师 / 外部作者（19 篇小程序评测）</span>
+                <span class="cat work">外部作品</span>
+                <span class="date">2017-2019</span>
+            </a>
+
+            <a class="post-row" data-cat="work" href="https://liqi.io" target="_blank" rel="noopener">
+                <span class="id">W2</span>
+                <span class="t">利器xVLOG · 组织者及采访人（采访 23 位 Vlog 博主）</span>
+                <span class="cat work">外部作品</span>
+                <span class="date">2018-2019</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- 能力 -->
+    <section id="skills">
+        <div class="section-head reveal">
+            <h2><span class="id">05 /</span>能力 & 工具</h2>
+        </div>
+        <div class="skills-wrap">
+            <div class="panel reveal">
+                <div class="panel-head"><h3>工具 & 平台</h3></div>
+                <div class="skill-group">
+                    <div class="glabel">AI 内容工具</div>
+                    <span class="skill-tag">ChatGPT</span>
+                    <span class="skill-tag">Claude</span>
+                    <span class="skill-tag">DeepSeek</span>
+                    <span class="skill-tag">豆包</span>
+                    <span class="skill-tag">即梦</span>
+                    <span class="skill-tag">Midjourney</span>
+                </div>
+                <div class="skill-group">
+                    <div class="glabel">数据分析</div>
+                    <span class="skill-tag">Google Analytics</span>
+                    <span class="skill-tag">Search Console</span>
+                    <span class="skill-tag">Semrush</span>
+                    <span class="skill-tag">SimilarWeb</span>
+                </div>
+                <div class="skill-group">
+                    <div class="glabel">内容平台</div>
+                    <span class="skill-tag">公众号</span>
+                    <span class="skill-tag">知识星球</span>
+                    <span class="skill-tag">小红书</span>
+                    <span class="skill-tag">知乎</span>
+                    <span class="skill-tag">视频号</span>
+                    <span class="skill-tag">CSDN</span>
+                    <span class="skill-tag">搜狐</span>
+                </div>
+                <div class="skill-group">
+                    <div class="glabel">开发 & 出海</div>
+                    <span class="skill-tag">Python 脚本</span>
+                    <span class="skill-tag">Playwright 自动分发</span>
+                    <span class="skill-tag">Obsidian 知识库</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">YouTube · Reddit · X</span>
+                    <span class="skill-tag">谷歌应用商店</span>
+                </div>
+            </div>
+            <div class="panel reveal">
+                <div class="panel-head"><h3>核心能力 · 自评</h3></div>
+                <div class="skill-block">
+                    <ul>
+                        <li>AI 内容创作 / 结构化写作<span class="pct">92%</span><span class="track bar-track"><div class="bar-fill" data-w="92%" style="background:var(--accent)"></div></span></li>
+                        <li>私域转化内容（朋友圈/社群/话术）<span class="pct">88%</span><span class="track bar-track"><div class="bar-fill" data-w="88%" style="background:var(--purple)"></div></span></li>
+                        <li>微信生态 · 公众号矩阵运营<span class="pct">90%</span><span class="track bar-track"><div class="bar-fill" data-w="90%" style="background:var(--green)"></div></span></li>
+                        <li>GEO / 生成式引擎优化<span class="pct">90%</span><span class="track bar-track"><div class="bar-fill" data-w="90%" style="background:var(--amber)"></div></span></li>
+                        <li>嘉宾对接 · 访谈共创<span class="pct">82%</span><span class="track bar-track"><div class="bar-fill" data-w="82%" style="background:var(--sky)"></div></span></li>
+                        <li>数据复盘 · 内容优化<span class="pct">85%</span><span class="track bar-track"><div class="bar-fill" data-w="85%" style="background:var(--red)"></div></span></li>
+                    </ul>
+                </div>
+                <div class="honor">
+                    🏆 <b>第四届中国大学生新媒体创意大赛</b> 最佳原创作品奖（《茶味人生》）<br>
+                    · CET4 · 国家计算机一级
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta reveal">
+        <h2>懂生财圈、会AI内容、能私域转化 —— 我可以直接上手</h2>
+        <p>7年经验 · AI内容创作 · 私域转化 · GEO实战 · 访谈共创 —— 期待与你共事</p>
+        <div class="links">
+            <a class="btn btn-primary" href="mailto:903536006@qq.com">✉ 903536006@qq.com</a>
+            <a class="btn btn-ghost" href="tel:15159671233">📱 15159671233</a>
+            <a class="btn btn-ghost" href="https://b224422d.zhubai.love/" target="_blank" rel="noopener">📱 微信号 b224422d</a>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="motto">何雪红 · 二二得四 · 真实实践 · 持续记录 · 可验证的成长</div>
+        <div class="mono-note">© 2026 · data verified from resume · built with HTML/CSS/JS</div>
+    </footer>
+
+</div>
+
+<script>
+    // 文章分类筛选
+    const filters = document.getElementById('filters');
+    const rows = document.querySelectorAll('#postList .post-row');
+    filters.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pill');
+        if (!btn) return;
+        filters.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        rows.forEach(r => {
+            r.style.display = (f === 'all' || r.dataset.cat === f) ? 'flex' : 'none';
+        });
+    });
+
+    // 项目分类筛选
+    const projFilters = document.getElementById('projFilters');
+    const cards = document.querySelectorAll('#projGrid .p-card');
+    projFilters.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pill');
+        if (!btn) return;
+        projFilters.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        cards.forEach(c => {
+            c.style.display = (f === 'all' || c.dataset.cat === f) ? 'block' : 'none';
+        });
+    });
+
+    // 滚动渐入 + 进度条动画
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(en => {
+            if (en.isIntersecting) {
+                en.target.classList.add('visible');
+                en.target.querySelectorAll('.bar-fill').forEach(b => {
+                    b.style.width = b.dataset.w || '0%';
+                });
+                io.unobserve(en.target);
+            }
+        });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
 </body>
 </html>
